@@ -12,6 +12,9 @@ ENTRY = (
     "the final boss has unionized, and frankly, so have the goblins."
 )
 
+# The competition's gate: the written text must be 1-200 characters.
+assert 1 <= len(ENTRY) <= 200, "entry must be 1-200 characters"
+
 
 def main():
     os.umask(0o022)
